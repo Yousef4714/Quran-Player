@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quran Player</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/0ab264a807.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="cont">
+        <div class="player">
+            <nav>
+                <div class="circle">
+                    <i class="fa-solid fa-angle-left"></i>
+                </div>
+                <div class="circle">
+                   <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+            <img src="Screenshot 2025-08-14 095105.png" class="img">
+        <h1>Surah Al Noor</h1>
+        <p>Salman Al Otaibi / Quran reciter</p>
+      <audio id="song">
+        <source src="036.mp3" type="audio/mpeg">
+      </audio>
+      <input type="range" value="0" id="prog">
+<div class="controls">
+    <div>
+        <i class="fa-solid fa-backward"></i>
+    </div>
+      <div onclick="playp()">
+        <i class="fa-solid fa-play" id="control"></i>
+        <!-- <i class="fa-solid fa-pause"></i> -->
+    </div>
+      <div>
+        <i class="fa-solid fa-forward"></i>
+    </div>
+</div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
